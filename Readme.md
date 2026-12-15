@@ -8,7 +8,16 @@
 
 # Hackathon Kiro AWS × Campus Digital FP
 
-*Briefing interno*
+## Equipos seleccionados para la deliveración final
+
+| Pos | Usuario | Nombre del repo | URL | Carpeta local |
+|---|---|---|---|---|
+| 1 | Jacon-h | `HackatonKiro26-27-Jaime-Acon-Andreas-Fernandez` | https://github.com/Jacon-h/HackatonKiro26-27-Jaime-Acon-Andreas-Fernandez | `repos/Jacon-h` |
+| 2 | rsolanillac-oss | `HackatonKiro26-27-TelmoCasabiel-RobertoSolanilla` | https://github.com/rsolanillac-oss/HackatonKiro26-27-TelmoCasabiel-RobertoSolanilla | `repos/rsolanillac-oss` |
+| 3 | CHORIZO24357 | `Hk-1daw-nic-die` | https://github.com/CHORIZO24357/Hk-1daw-nic-die | `repos/CHORIZO24357` |
+| 4 | mpardos-stack | `HackatonKiro26-27-Marcos-Dario` | https://github.com/mpardos-stack/HackatonKiro26-27-Marcos-Dario | `repos/mpardos-stack` |
+| 6 | apv478 | `HackatonKiro26-27-APV` | https://github.com/apv478/HackatonKiro26-27-APV | `repos/apv478` |
+| 7 | azaydana | `HackatonKiro26-27-Ayoub-Nico` | https://github.com/azaydana/HackatonKiro26-27-Ayoub-Nico | `repos/azaydana` |
 
 
 ## 1. El reto
