@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donar · Donaciones y certificados</title>
+  <meta name="description" content="Página pública de donaciones. Prototipo con pago simulado y datos ficticios.">
+  <link rel="stylesheet" href="./src/estilos/base.css">
+  <link rel="stylesheet" href="./src/estilos/formularios.css">
+  <link rel="stylesheet" href="./src/estilos/impresion.css" media="print">
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera" id="cabecera-entidad">
+    <p class="cabecera__titulo">Donaciones</p>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <noscript><p class="aviso aviso--error">Esta página necesita JavaScript para funcionar.</p></noscript>
+  </main>
+
+  <div id="anuncios" class="solo-lectores" role="status" aria-live="polite"></div>
+
+  <footer class="pie">
+    <p>Prototipo con datos ficticios y pago simulado. Los datos se guardan solo en este navegador.</p>
+    <ul>
+      <li><a href="./aviso-legal.html">Aviso legal</a></li>
+      <li><a href="./privacidad.html">Política de privacidad</a></li>
+    </ul>
+    <div class="patrocinio">
+      <p>Proyecto creado para el Hackathon Kiro AWS × Campus Digital FP</p>
+      <ul class="logos">
+        <li><img src="./images/aws-logo.png" alt="Logotipo de AWS" width="112" height="67"></li>
+        <li><img src="./images/cfp-logo.png" alt="Logotipo de Campus Digital FP" width="72" height="72"></li>
+        <li><img src="./images/apser-logo.png" alt="Logotipo de Apser" width="168" height="44"></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script type="module" src="./src/publico.js"></script>
+</body>
+</html>

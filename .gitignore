@@ -1,0 +1,26 @@
+# Dependencias
+node_modules/
+
+# Entorno y secretos
+.env
+.env.*
+*.pem
+*.key
+
+# Registros
+*.log
+npm-debug.log*
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Cobertura y temporales
+coverage/
+.tmp/
+*.tmp
+
+# NO se excluye .kiro/ (specs, steering, skills y hooks son entregables)

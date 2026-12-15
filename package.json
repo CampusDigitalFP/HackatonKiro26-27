@@ -1,0 +1,11 @@
+{
+  "name": "donaciones-ong",
+  "version": "1.0.0",
+  "description": "Registro de donaciones en dinero y certificados fiscales para una ONG (demo del hackathon).",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node servidor.js",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donaciones y certificados fiscales</title>
+  <meta name="description" content="Registro de donaciones en dinero y certificados fiscales para una ONG. Demo con datos ficticios.">
+  <link rel="stylesheet" href="./src/estilos/base.css">
+  <link rel="stylesheet" href="./src/estilos/formularios.css">
+  <link rel="stylesheet" href="./src/estilos/impresion.css" media="print">
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <p class="cabecera__titulo">Donaciones y certificados</p>
+    <nav aria-label="Principal" class="menu">
+      <ul>
+        <li><a href="#/" data-ruta="inicio">Inicio</a></li>
+        <li><a href="#/entidad" data-ruta="entidad">Entidad</a></li>
+        <li><a href="#/donantes" data-ruta="donantes">Donantes</a></li>
+        <li><a href="#/donaciones" data-ruta="donaciones">Donaciones</a></li>
+        <li><a href="#/anuales" data-ruta="anuales">Anuales</a></li>
+        <li><a href="#/panel" data-ruta="panel">Panel</a></li>
+        <li><a href="#/modelo182" data-ruta="modelo182">Modelo 182</a></li>
+        <li><a href="./donar.html">Página pública</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <noscript><p class="aviso aviso--error">Esta aplicación necesita JavaScript para funcionar.</p></noscript>
+  </main>
+
+  <div id="anuncios" class="solo-lectores" role="status" aria-live="polite"></div>
+
+  <footer class="pie">
+    <p>Aplicación de demostración con datos ficticios. Los datos se guardan solo en este navegador.</p>
+    <ul>
+      <li><a href="./aviso-legal.html">Aviso legal</a></li>
+      <li><a href="./privacidad.html">Política de privacidad</a></li>
+    </ul>
+    <div class="patrocinio">
+      <p>Proyecto creado para el Hackathon Kiro AWS × Campus Digital FP</p>
+      <ul class="logos">
+        <li><img src="./images/aws-logo.png" alt="Logotipo de AWS" width="112" height="67"></li>
+        <li><img src="./images/cfp-logo.png" alt="Logotipo de Campus Digital FP" width="72" height="72"></li>
+        <li><img src="./images/apser-logo.png" alt="Logotipo de Apser" width="168" height="44"></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

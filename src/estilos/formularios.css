@@ -1,0 +1,53 @@
+/* Formularios accesibles */
+.formulario { max-width: 40rem; }
+.campo { margin: 0 0 1.25rem; }
+.campo label, .campo legend { display: block; font-weight: 700; margin-bottom: .25rem; padding: 0; }
+.campo .obligatorio { color: var(--error); }
+.campo__ayuda { margin: 0 0 .35rem; color: var(--texto-suave); font-size: .95rem; }
+
+.campo input[type="text"],
+.campo input[type="date"],
+.campo input[type="number"],
+.campo select,
+.campo textarea {
+  display: block;
+  width: 100%;
+  min-height: var(--medida-minima);
+  padding: .5rem .65rem;
+  font: inherit;
+  color: var(--texto);
+  background: #fff;
+  border: 2px solid var(--borde);
+  border-radius: .35rem;
+}
+.campo textarea { min-height: 6rem; resize: vertical; }
+.campo [aria-invalid="true"] { border-color: var(--error); }
+
+.campo__error, .campo__aviso { margin: .35rem 0 0; font-weight: 600; }
+.campo__error { color: var(--error); }
+.campo__aviso { color: var(--aviso); }
+.campo__error:empty, .campo__aviso:empty { display: none; }
+.campo__error::before { content: "Error: "; }
+.campo__aviso::before { content: "Aviso: "; }
+
+fieldset.campo { border: 2px solid var(--borde); border-radius: .35rem; padding: .75rem 1rem; }
+
+/* Radios y casillas con zona táctil de al menos 44 px */
+.opcion {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  min-height: var(--medida-minima);
+}
+.opcion input { width: 1.5rem; height: 1.5rem; flex: 0 0 auto; margin: 0; accent-color: var(--primario); }
+.opcion label { margin: 0; font-weight: 400; flex: 1; padding: .4rem 0; }
+
+.info-proteccion {
+  margin: 1.25rem 0;
+  padding: .75rem 1rem;
+  background: var(--fondo-suave);
+  border: 1px solid var(--borde);
+  border-radius: .35rem;
+  font-size: .95rem;
+}
+.info-proteccion p { margin: .25rem 0; }

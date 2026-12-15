@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Actualizar y ejecutar tests al guardar lógica",
+      "trigger": "PostFileSave",
+      "description": "Al guardar JavaScript de lógica o validaciones, crea o actualiza su test en tests/ y ejecuta node --test.",
+      "matcher": "src[\\\\/](logica|validaciones)[\\\\/][^\\\\/]+\\.js$",
+      "action": {
+        "type": "agent",
+        "prompt": "Se ha guardado un archivo JavaScript de lógica o validaciones en src/logica/ o src/validaciones/. 1) Comprueba si existe su test en tests/ con el mismo nombre (nombre.test.js). Si no existe, créalo con node:test y node:assert/strict. Si existe, actualízalo para cubrir las funciones nuevas o modificadas, incluidos casos límite y de error. 2) Si el archivo afecta al certificado, verifica que los tests comprueban los seis elementos obligatorios de la skill certificado-fiscal. 3) Ejecuta \"node --test\" desde la raíz del proyecto e informa del resultado. Si algún test falla, corrige el código o el test según corresponda. Responde en español y no toques archivos que no estén relacionados."
+      }
+    }
+  ]
+}

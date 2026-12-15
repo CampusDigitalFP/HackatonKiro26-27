@@ -1,0 +1,21 @@
+/* Impresión: solo se imprime el certificado, en negro sobre blanco. */
+@page { margin: 18mm; }
+
+body { color: #000; background: #fff; font-size: 12pt; }
+
+.cabecera, .pie, .patrocinio, .logos, .salto, .no-imprimir, #anuncios, .acciones, .menu, noscript { display: none !important; }
+
+main { max-width: none; margin: 0; padding: 0; min-height: 0; }
+
+a { color: #000; text-decoration: none; }
+
+.certificado {
+  border: 1px solid #000;
+  padding: 12mm;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.certificado h1 { font-size: 20pt; text-align: center; }
+.certificado h2 { font-size: 13pt; margin: 6mm 0 2mm; border-bottom: 1px solid #000; }
+.certificado__firma { break-inside: avoid; }
+.certificado__espacio-firma { height: 30mm; border: 1px solid #000; }

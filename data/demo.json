@@ -1,0 +1,64 @@
+{
+  "entidad": {
+    "denominacion": "Asociación Ejemplo Solidario (DEMO)",
+    "nif": "G12345670",
+    "domicilio": "Calle Inventada 1, 28000 Ciudad Ficticia",
+    "finalidad": "Apoyo escolar y alimentación para menores en riesgo de exclusión (datos ficticios de demostración)",
+    "mision": "Acompañar a menores y familias en riesgo de exclusión con apoyo escolar y alimentación (texto ficticio).",
+    "contacto": "info@ejemplo.invalid · 900 000 000 (datos ficticios)",
+    "logo": "./images/logo-demo.svg",
+    "acogidaLey49": true
+  },
+  "donantes": [
+    {
+      "id": "demo-donante-1",
+      "tipo": "fisica",
+      "nombre": "Persona Ficticia Uno (DEMO)",
+      "nif": "12345678A",
+      "domicilio": "Calle Falsa 2, 3ºB, 41000 Ciudad Ficticia",
+      "consentimiento": { "fecha": "2026-11-01", "version": "1.0" }
+    },
+    {
+      "id": "demo-donante-2",
+      "tipo": "fisica",
+      "nombre": "Persona Ficticia Dos (DEMO)",
+      "nif": "23456789A",
+      "domicilio": "Avenida Imaginaria 15, 08000 Ciudad Ficticia",
+      "consentimiento": { "fecha": "2026-11-01", "version": "1.0" }
+    },
+    {
+      "id": "demo-donante-3",
+      "tipo": "fisica",
+      "nombre": "Persona Ficticia Tres (DEMO)",
+      "nif": "X1234567A",
+      "domicilio": "Plaza de Ejemplo 7, 46000 Ciudad Ficticia",
+      "consentimiento": { "fecha": "2026-11-01", "version": "1.0" }
+    },
+    {
+      "id": "demo-donante-4",
+      "tipo": "juridica",
+      "nombre": "Empresa Ficticia Uno SL (DEMO)",
+      "nif": "B12345670",
+      "domicilio": "Polígono Inventado, nave 4, 50000 Ciudad Ficticia",
+      "consentimiento": { "fecha": "2026-11-01", "version": "1.0" }
+    },
+    {
+      "id": "demo-donante-5",
+      "tipo": "juridica",
+      "nombre": "Fundación Ficticia Dos (DEMO)",
+      "nif": "G98765430",
+      "domicilio": "Calle Supuesta 22, 48000 Ciudad Ficticia",
+      "consentimiento": { "fecha": "2026-11-01", "version": "1.0" }
+    }
+  ],
+  "donaciones": [
+    { "id": "demo-donacion-7", "donanteId": "demo-donante-1", "fecha": "2024-06-20", "importeCentimos": 20000, "formaPago": "transferencia" },
+    { "id": "demo-donacion-8", "donanteId": "demo-donante-1", "fecha": "2025-06-18", "importeCentimos": 30000, "formaPago": "transferencia" },
+    { "id": "demo-donacion-1", "donanteId": "demo-donante-1", "fecha": "2026-03-15", "importeCentimos": 15000, "formaPago": "transferencia" },
+    { "id": "demo-donacion-2", "donanteId": "demo-donante-1", "fecha": "2026-09-10", "importeCentimos": 25000, "formaPago": "tarjeta" },
+    { "id": "demo-donacion-3", "donanteId": "demo-donante-2", "fecha": "2026-05-02", "importeCentimos": 2000, "formaPago": "bizum" },
+    { "id": "demo-donacion-4", "donanteId": "demo-donante-3", "fecha": "2026-07-21", "importeCentimos": 7500, "formaPago": "efectivo" },
+    { "id": "demo-donacion-5", "donanteId": "demo-donante-4", "fecha": "2026-10-05", "importeCentimos": 125000, "formaPago": "transferencia" },
+    { "id": "demo-donacion-6", "donanteId": "demo-donante-5", "fecha": "2026-12-01", "importeCentimos": 30000, "formaPago": "domiciliacion" }
+  ]
+}
